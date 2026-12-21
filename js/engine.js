@@ -148,10 +148,10 @@ const MYCLUB_SQUADS = {
   "Deportivo La Coruna": [["GK","Parrenno",65],["DF","Lopez",64],["DF","Barreiro",64],["DF","Pablo Garcia",63],["DF","Hernandez",62],["MF","Bergantino",63],["MF","Mario Suarez",64],["MF","Yeremay",66],["AT","Asor",63],["AT","Barcia",62],["AT","Mella",62]],
   "Real Murcia": [["GK","Nacho",61],["DF","Loro",60],["DF","Pena",61],["DF","Alonso",60],["DF","Munoz",59],["MF","Parejo",61],["MF","Sanchidrian",60],["MF","Reina",59],["AT","Eloy",61],["AT","Gonzalo",60],["AT","Alejandro",59]],
   "CD Tenerife": [["GK","Ortega",62],["DF","Jose Leon",63],["DF","Alvarez",62],["DF","Serrano",61],["DF","Gonzalez",60],["MF","Aitor",62],["MF","Moises",61],["MF","Lozano",60],["AT","Naranjo",63],["AT","Cabrera",61],["AT","Salazar",60]],
-  "Racing Santander": [["GK","Miquele",63],["DF","Valentin",62],["DF","Perez",63],["DF","Mantilla",61],["DF","Zalaya",60],["MF","Cobo",62],["MF","Lagreca",61],["MF","IÃ±igo",61],["AT","Agius",63],["AT","Suleiman",62],["AT","Gonzalez",60]],
+  "Racing Santander": [["GK","Miquele",63],["DF","Valentin",62],["DF","Perez",63],["DF","Mantilla",61],["DF","Zalaya",60],["MF","Cobo",62],["MF","Lagreca",61],["MF","Iñigo",61],["AT","Agius",63],["AT","Suleiman",62],["AT","Gonzalez",60]],
   "CD Mirandes": [["GK","Rufea",60],["DF","Royo",60],["DF","Martinez",61],["DF","Exposito",59],["DF","Dominguez",59],["MF","Siverio",60],["MF","Camacho",60],["MF","Bouzon",59],["AT","Ekain",61],["AT","Latasa",60],["AT","Hernani",58]],
   "Albacete Balompie": [["GK","Gonzalez",60],["DF","Pena",60],["DF","Garcia",61],["DF","Rodri",59],["DF","Ruano",58],["MF","Zapater",61],["MF","Omar",60],["MF","Fernandez",59],["AT","Herve",60],["AT","Nunez",59],["AT","Vazquez",58]],
-  "Granada CF": [["GK","Fuzato",65],["DF","Briceno",63],["DF","Ingason",64],["DF","Pellistri",62],["DF","Neva",62],["MF","Gonzalez",63],["MF","Martin",63],["MF","Puertas",64],["AT","BoyÃ©",66],["AT","Castillejo",64],["AT","Soriano",61]],
+  "Granada CF": [["GK","Fuzato",65],["DF","Briceno",63],["DF","Ingason",64],["DF","Pellistri",62],["DF","Neva",62],["MF","Gonzalez",63],["MF","Martin",63],["MF","Puertas",64],["AT","Boyé",66],["AT","Castillejo",64],["AT","Soriano",61]],
   "Levante UD": [["GK","Andres",63],["DF","Ivan",63],["DF","Duarte",64],["DF","Clemente",62],["DF","Ander",61],["MF","Pablo",63],["MF","Rochina",63],["MF","Carlos Alvarez",64],["AT","Semi",64],["AT","Brugui",63],["AT","Espi",61]],
   "Elche CF": [["GK","San Roman",63],["DF","Banacolocha",62],["DF","Pepelu",63],["DF","Chino",61],["DF","Alberto",61],["MF","Guti",63],["MF","Boye",62],["MF","Rico",62],["AT","Moha",64],["AT","Lusamba",63],["AT","Casas",60]],
   "Real Valladolid B": [["GK","Fernandez",59],["DF","Garcia",59],["DF","Martin",58],["DF","Diego",58],["DF","Sergio",57],["MF","Mario",59],["MF","Iker",58],["MF","Pablo",57],["AT","Adrian",59],["AT","Jordan",58],["AT","Ivo",56]],
@@ -175,10 +175,10 @@ const MYCLUB_SQUADS = {
   "1. FC Magdeburg": [["GK","Reimann",62],["DF","Muller",61],["DF","Teixeira",61],["DF","Kruger",60],["DF","Jakel",60],["MF","Krempicki",62],["MF","El Hankouri",61],["MF","Ito",61],["AT","Lescano",62],["AT","Musonda",61],["AT","Atik",60]],
   "Eintracht Braunschweig": [["GK","Grahl",61],["DF","Gasda",61],["DF","Wiebe",60],["DF","Ba",60],["DF","Otubamjo",59],["MF","Kaufman",61],["MF","Behrens",60],["MF","Henning",60],["AT","Multhaup",61],["AT","Ujah",61],["AT","Gomez",60]],
   "SSV Ulm 1846": [["GK","Hild",61],["DF","Higl",61],["DF","Stojanovic",60],["DF","Lang",60],["DF","Rottweiler",59],["MF","Rottenthaler",60],["MF","Beyer",60],["MF","Glaser",59],["AT","Seufert",60],["AT","Dzabic",60],["AT","Aydin",59]],
-  "Jahn Regensburg": [["GK","Meyer",60],["DF","Hein",60],["DF","Sauer",59],["DF","Gimber",59],["DF","Schnell",58],["MF","PrÃ¶ger",59],["MF","Besuschkow",59],["MF","Sachse",58],["AT","Kother",60],["AT","Otto",60],["AT","Niasse",59]],
+  "Jahn Regensburg": [["GK","Meyer",60],["DF","Hein",60],["DF","Sauer",59],["DF","Gimber",59],["DF","Schnell",58],["MF","Pröger",59],["MF","Besuschkow",59],["MF","Sachse",58],["AT","Kother",60],["AT","Otto",60],["AT","Niasse",59]],
   "SV Elversberg": [["GK","Krist",61],["DF","Fechner",61],["DF","Baumgartner",60],["DF","Jungkurth",59],["DF","Soklar",59],["MF","Wanner",60],["MF","Shahin",60],["MF","Neudecker",61],["AT","Dams",60],["AT","Fahlstedt",59],["AT","Simic",58]],
-  "Preussen Munster": [["GK","Seidel",59],["DF","Benger",59],["DF","KÃ¶hler",58],["DF","Goldan",58],["DF","Scherder",57],["MF","Dombrowka",59],["MF","Gersbach",58],["MF","Heldmann",57],["AT","Lokotsch",59],["AT","Bischof",58],["AT","Pidde",57]],
-  "Schalke 04": [["GK","FÃ¤hrmann",66],["DF","Bulut",65],["DF","Kaminski",64],["DF","Sylla",64],["DF","Bekkali",62],["MF","KabadayÄ±",64],["MF","Bachmann",63],["MF","Ofori",62],["AT","Karaman",66],["AT","AygÃ¼n",64],["AT","Lasme",62]],
+  "Preussen Munster": [["GK","Seidel",59],["DF","Benger",59],["DF","Köhler",58],["DF","Goldan",58],["DF","Scherder",57],["MF","Dombrowka",59],["MF","Gersbach",58],["MF","Heldmann",57],["AT","Lokotsch",59],["AT","Bischof",58],["AT","Pidde",57]],
+  "Schalke 04": [["GK","Fährmann",66],["DF","Bulut",65],["DF","Kaminski",64],["DF","Sylla",64],["DF","Bekkali",62],["MF","Kabadayı",64],["MF","Bachmann",63],["MF","Ofori",62],["AT","Karaman",66],["AT","Aygün",64],["AT","Lasme",62]],
   "Sassuolo": [["GK","Pigliacelli",67],["DF","Toljan",66],["DF","Viti",65],["DF","Muharemovic",64],["DF","Missaoi",63],["MF","Boloca",65],["MF","Moro",64],["MF","Lipani",63],["AT","Berardi",74],["AT","Mulattieri",70],["AT","Antiste",63]],
   "US Cremonese": [["GK","Sarr",63],["DF","Varnier",64],["DF","Bianchetti",63],["DF","Rillo",62],["DF","Fornari",61],["MF","Castagnetti",64],["MF","Bertagnoli",63],["MF","Parisi",62],["AT","Okwonkwo",63],["AT","Cervi",63],["AT","Antonucci",62]],
   "Pisa SC": [["GK","Torriani",63],["DF","Canestrelli",63],["DF","Carvalho",63],["DF","Quignoz",62],["DF","Birindelli",62],["MF","Drager",63],["MF","Marin",63],["MF","Tramoni",63],["AT","Mlakar",64],["AT","Moreo",62],["AT","Guie Gneba",61]],
@@ -197,14 +197,14 @@ const MYCLUB_SQUADS = {
   "Cosenza Calcio": [["GK","Festa",56],["DF","Rizzo",57],["DF","Clemente",55],["DF","Ghazoini",54],["DF","Driussi",53],["MF","Rocca",56],["MF","Coppola",55],["MF","Tiriticello",54],["AT","Cianci",55],["AT","Verna",55],["AT","Bianchini",54]],
   "SPAL": [["GK","Begic",56],["DF","Fiori",55],["DF","Botturi",54],["DF","Missori",55],["DF","Fiordaliso",53],["MF","Mancuso",55],["MF","Pettinari",54],["MF","Cocomello",54],["AT","Cerri",56],["AT","Lapena",54],["AT","Mancini",53]],
   "Benevento Calcio": [["GK","Cragno",55],["DF","Leveratto",54],["DF","Rullo",54],["DF","Sarri",53],["DF","Venditti",53],["MF","Tello",55],["MF","Riggio",54],["MF","Insigne",55],["AT","Piccolo",54],["AT","Tufano",53],["AT","Moncini",55]],
-  "Calcio Lecco 1912": [["GK","Gabellini",54],["DF","IoniÈ›Äƒ",54],["DF","Zambataro",53],["DF","Bianchi",53],["DF","Pascali",52],["MF","Majer",54],["MF","Bottone",53],["MF","Signori",52],["AT","Galieni",54],["AT","Marcandalli",53],["AT","Careccia",52]],
+  "Calcio Lecco 1912": [["GK","Gabellini",54],["DF","Ioniță",54],["DF","Zambataro",53],["DF","Bianchi",53],["DF","Pascali",52],["MF","Majer",54],["MF","Bottone",53],["MF","Signori",52],["AT","Galieni",54],["AT","Marcandalli",53],["AT","Careccia",52]],
   "Sudtirol": [["GK","Poluzzi",55],["DF","Miangue",55],["DF","Bettini",54],["DF","Rossi",53],["DF","Merlini",53],["MF","Tolo",54],["MF","Peralta",53],["MF","Fischnaller",55],["AT","Camaj",55],["AT","Fall",53],["AT","Voltan",52]],
   "Virtus Entella": [["GK","Parlanti",52],["DF","Turchetta",51],["DF","Ceccarelli",52],["DF","Pozzoni",50],["DF","Zarbana",50],["MF","Grossi",52],["MF","Bruzzo",51],["MF","Nebbia",50],["AT","Caponi",52],["AT","Sibilli",50],["AT","Guidi",49]],
-  "Cesena FC": [["GK","Merlini",54],["DF","Toledo",54],["DF","Ferrari",55],["DF","Ciambrich",53],["DF","Favilla",52],["MF","CalÃ²",54],["MF","Bertolo",53],["MF","Castellano",54],["AT","Zerbin",55],["AT","Santini",53],["AT","Obeng",52]],
+  "Cesena FC": [["GK","Merlini",54],["DF","Toledo",54],["DF","Ferrari",55],["DF","Ciambrich",53],["DF","Favilla",52],["MF","Calò",54],["MF","Bertolo",53],["MF","Castellano",54],["AT","Zerbin",55],["AT","Santini",53],["AT","Obeng",52]],
   "Padova": [["GK","Bordin",52],["DF","Ruffo",52],["DF","Fantoni",51],["DF","Basso",51],["DF","Pinna",50],["MF","Rada",52],["MF","Mazzetto",51],["MF","Perrotta",51],["AT","Borrelli",52],["AT","Cocuzza",51],["AT","Tundo",50]],
   "Vicenza": [["GK","Russo",54],["DF","Di Piazza",53],["DF","Sabo",54],["DF","Giordani",52],["DF","Martinelli",52],["MF","Iori",54],["MF","Carraro",53],["MF","Modolo",52],["AT","Marcellusi",54],["AT","Pio Loco",53],["AT","Biressi",51]],
   "Carrarese": [["GK","Viviani",51],["DF","Pradelli",51],["DF","Meconi",51],["DF","Fontana",50],["DF","Pandolfi",50],["MF","Casarini",51],["MF","Zampano",51],["MF","Schettino",52],["AT","Tavano",53],["AT","Cerri",50],["AT","Boccardi",49]],
-  "Juventus Next Gen": [["GK","Daffara",53],["DF","Ravanello",52],["DF","Sekhon",52],["DF","Miretti",54],["DF","Bianco",51],["MF","Hasa",53],["MF","Coudert",52],["MF","Turicchia",52],["AT","Mbangula",58],["AT","YÄ±ldÄ±rÄ±m",53],["AT","Licini",50]],
+  "Juventus Next Gen": [["GK","Daffara",53],["DF","Ravanello",52],["DF","Sekhon",52],["DF","Miretti",54],["DF","Bianco",51],["MF","Hasa",53],["MF","Coudert",52],["MF","Turicchia",52],["AT","Mbangula",58],["AT","Yıldırım",53],["AT","Licini",50]],
   "Atalanta U23": [["GK","Perri",52],["DF","Fiordaliso",52],["DF","Casisa",51],["DF","Kossounou",52],["DF","Bordin",50],["MF","Buljic",52],["MF","Vismara",53],["MF","Cassei",51],["AT","Djuipty",52],["AT","Mercerin",53],["AT","Olzer",50]],
   "Pescara Calcio": [["GK","Scarperia",52],["DF","Lucchesi",52],["DF","Quintana",51],["DF","Moro",51],["DF","Fragetta",50],["MF","Sgarra",52],["MF","Drudi",51],["MF","Sapone",50],["AT","Sibilli",53],["AT","Pellegrini",52],["AT","Fumagalli",50]],
   "Avellino": [["GK","Gallo",54],["DF","Rizzo",54],["DF","Camporese",53],["DF","Sarr",52],["DF","Mazzone",52],["MF","Piccinini",53],["MF","D'Alterio",52],["MF","Tello",53],["AT","Castellano",53],["AT","Bianchini",52],["AT","Palumbo",51]],
@@ -221,21 +221,21 @@ const MYCLUB_SQUADS = {
   "Sorrento": [["GK","Viviani",50],["DF","Pinna",50],["DF","Fantoni",49],["DF","Sgarra",49],["DF","Rinaldi",48],["MF","Rada",50],["MF","Mancini",49],["MF","Ruggiero",49],["AT","Corsetti",50],["AT","Espinosa",49],["AT","Volpe",48]],
   "FC Metz": [["GK","Oukidja",65],["DF","Sy",61],["DF","Latombe",61],["DF","Diallo",60],["DF","Kechid",59],["MF","Camara",61],["MF","Ndour",60],["MF","Jallow",59],["AT","Mafouta",62],["AT","Amenallah",60],["AT","Boakye",60]],
   "FC Lorient": [["GK","Mvogo",64],["DF","Le Goff",60],["DF","Tangbo",60],["DF","Loric",61],["DF","Mendy",59],["MF","Abergel",61],["MF","Savage",60],["MF","Fayad",59],["AT","Sylvain",60],["AT","Kanga",61],["AT","Bakayoko",60]],
-  "AS Nancy Lorraine": [["GK","Couto",58],["DF","Ciss",58],["DF","Lahmer",57],["DF","Boudjemaa",58],["DF","Karim",57],["MF","DembÃ©lÃ©",58],["MF","Gibot",57],["MF","Roux",57],["AT","Chahiri",59],["AT","Brun",58],["AT","Bassou",57]],
-  "Paris FC": [["GK","Lopes",62],["DF","Ducasse",60],["DF","Seydi",60],["DF","Kebbal",59],["DF","Marteau",59],["MF","Camara",61],["MF","Bakker",60],["MF","TchokountÃ©",61],["AT","Guillaume",60],["AT","Bakari",61],["AT","Cadiou",59]],
+  "AS Nancy Lorraine": [["GK","Couto",58],["DF","Ciss",58],["DF","Lahmer",57],["DF","Boudjemaa",58],["DF","Karim",57],["MF","Dembélé",58],["MF","Gibot",57],["MF","Roux",57],["AT","Chahiri",59],["AT","Brun",58],["AT","Bassou",57]],
+  "Paris FC": [["GK","Lopes",62],["DF","Ducasse",60],["DF","Seydi",60],["DF","Kebbal",59],["DF","Marteau",59],["MF","Camara",61],["MF","Bakker",60],["MF","Tchokounté",61],["AT","Guillaume",60],["AT","Bakari",61],["AT","Cadiou",59]],
   "Rodez AF": [["GK","Bvouma",57],["DF","Mendy",57],["DF","Boyer",57],["DF","Raux-Yao",58],["DF","Bouali",56],["MF","Dembele",57],["MF","Youssouf",57],["MF","Ravelomanantsoa",56],["AT","Nkada",58],["AT","Kerouedan",57],["AT","Bougou",56]],
   "EA Guingamp": [["GK","Mady",58],["DF","Soppy",58],["DF","Le Roux",59],["DF","Luvambo",57],["DF","Koita",57],["MF","Picouleau",58],["MF","Marie",58],["MF","Gomis",57],["AT","Boudraa",58],["AT","Guitoun",58],["AT","Duku",57]],
   "Stade Lavallois": [["GK","Petrucci",57],["DF","Titeur",56],["DF","Chaveriat",56],["DF","Lopes",57],["DF","Karamoh",56],["MF","Pelmard",57],["MF","Da Silva",56],["MF","Arib",56],["AT","Bouaddi",58],["AT","Sayoud",57],["AT","Lusamba",56]],
-  "AC Ajaccio": [["GK","SoliÄ",57],["DF","Avom",57],["DF","KonatÃ©",57],["DF","Bofunda",56],["DF","BotuÃ©",56],["MF","Nouri",57],["MF","Berre",56],["MF","Ikahecheg",56],["AT","Coulibaly",58],["AT","Semande",57],["AT","Gomis",56]],
-  "Amiens SC": [["GK","Diaw",58],["DF","Kanku",58],["DF","Opoku",57],["DF","TraorÃ©",57],["DF","Dibassy",57],["MF","Monke",58],["MF","Fofana",58],["MF","Kacem",57],["AT","Lusamba",59],["AT","Charlton",58],["AT","Willy",57]],
+  "AC Ajaccio": [["GK","Solič",57],["DF","Avom",57],["DF","Konaté",57],["DF","Bofunda",56],["DF","Botué",56],["MF","Nouri",57],["MF","Berre",56],["MF","Ikahecheg",56],["AT","Coulibaly",58],["AT","Semande",57],["AT","Gomis",56]],
+  "Amiens SC": [["GK","Diaw",58],["DF","Kanku",58],["DF","Opoku",57],["DF","Traoré",57],["DF","Dibassy",57],["MF","Monke",58],["MF","Fofana",58],["MF","Kacem",57],["AT","Lusamba",59],["AT","Charlton",58],["AT","Willy",57]],
   "SM Caen": [["GK","Reulet",58],["DF","Abdoulie",57],["DF","Vergos",57],["DF","Gomis",58],["DF","Mendy",57],["MF","Banga",58],["MF","Thomas",58],["MF","Ndiaye",57],["AT","Mendy",59],["AT","Gory",58],["AT","Coulibaly",57]],
-  "USL Dunkerque": [["GK","Verberne",57],["DF","Rodrigues",57],["DF","Georgin",56],["DF","Seydi",57],["DF","Batoum",56],["MF","KeÃ¯ta",57],["MF","Timmerman",57],["MF","Babik",56],["AT","Berthomier",58],["AT","KouamÃ©",57],["AT","Kouassi",56]],
-  "Pau FC": [["GK","Ollivier",56],["DF","Batisse",56],["DF","KandÃ©",56],["DF","Camara",55],["DF","Grain",55],["MF","Mons",56],["MF","Boussouf",56],["MF","Ntcham",57],["AT","D'Almeida",56],["AT","Labeau",55],["AT","Garita",55]],
-  "Red Star FC": [["GK","Mercier",56],["DF","Dunquet",56],["DF","Bouchard",55],["DF","Mensah",56],["DF","SanÃ©",55],["MF","Nkosi",56],["MF","Guitoun",55],["MF","Bouchet",55],["AT","Boateng",57],["AT","Sy",56],["AT","Millaud",55]],
-  "FC Annecy": [["GK","Mendy",56],["DF","Pelmard",56],["DF","Baradji",55],["DF","KonatÃ©",56],["DF","Diallo",55],["MF","Roux",56],["MF","Khalil",55],["MF","Dermaj",55],["AT","BaliÄ‡",57],["AT","Sahin",56],["AT","Bengui",55]],
+  "USL Dunkerque": [["GK","Verberne",57],["DF","Rodrigues",57],["DF","Georgin",56],["DF","Seydi",57],["DF","Batoum",56],["MF","Keïta",57],["MF","Timmerman",57],["MF","Babik",56],["AT","Berthomier",58],["AT","Kouamé",57],["AT","Kouassi",56]],
+  "Pau FC": [["GK","Ollivier",56],["DF","Batisse",56],["DF","Kandé",56],["DF","Camara",55],["DF","Grain",55],["MF","Mons",56],["MF","Boussouf",56],["MF","Ntcham",57],["AT","D'Almeida",56],["AT","Labeau",55],["AT","Garita",55]],
+  "Red Star FC": [["GK","Mercier",56],["DF","Dunquet",56],["DF","Bouchard",55],["DF","Mensah",56],["DF","Sané",55],["MF","Nkosi",56],["MF","Guitoun",55],["MF","Bouchet",55],["AT","Boateng",57],["AT","Sy",56],["AT","Millaud",55]],
+  "FC Annecy": [["GK","Mendy",56],["DF","Pelmard",56],["DF","Baradji",55],["DF","Konaté",56],["DF","Diallo",55],["MF","Roux",56],["MF","Khalil",55],["MF","Dermaj",55],["AT","Balić",57],["AT","Sahin",56],["AT","Bengui",55]],
   "Grenoble Foot 38": [["GK","Leroy",56],["DF","Monrose",56],["DF","Sabor",56],["DF","Perozzi",55],["DF","Jovin",55],["MF","Bakayoko",56],["MF","Ravet",56],["MF","Bodiger",56],["AT","Seydi",57],["AT","Tchouatcha",56],["AT","Kouakou",55]],
-  "SC Bastia": [["GK","Placide",57],["DF","Bouden",56],["DF","Mendy",56],["DF","Rouiller",56],["DF","Seydi",55],["MF","Peybernes",56],["MF","TrÃ©pagnier",56],["MF","Giannelli",56],["AT","QuÃ©rÃ©",57],["AT","Lenzini",56],["AT","Millaud",55]],
-  "US Quevilly-Rouen": [["GK","Lembet",55],["DF","Yattara",55],["DF","Ba",55],["DF","Diarra",55],["DF","Fofana",55],["MF","SoumarÃ©",56],["MF","D'Almeida",55],["MF","Zouaoui",55],["AT","Tshipamba",56],["AT","Gelmain",55],["AT","Sow",55]],
+  "SC Bastia": [["GK","Placide",57],["DF","Bouden",56],["DF","Mendy",56],["DF","Rouiller",56],["DF","Seydi",55],["MF","Peybernes",56],["MF","Trépagnier",56],["MF","Giannelli",56],["AT","Quéré",57],["AT","Lenzini",56],["AT","Millaud",55]],
+  "US Quevilly-Rouen": [["GK","Lembet",55],["DF","Yattara",55],["DF","Ba",55],["DF","Diarra",55],["DF","Fofana",55],["MF","Soumaré",56],["MF","D'Almeida",55],["MF","Zouaoui",55],["AT","Tshipamba",56],["AT","Gelmain",55],["AT","Sow",55]],
   "Valenciennes FC": [["GK","Carpentier",55],["DF","Kaba",55],["DF","Deketelaere",56],["DF","Buatu",56],["DF","Ponceau",55],["MF","Lopez",56],["MF","Rabillard",55],["MF","Van den Bossche",56],["AT","Noubi",56],["AT","Arib",55],["AT","Haouari",55]]
 };
 
@@ -3448,7 +3448,7 @@ function showGoalIndicator(team) {
 
     scorerText = 
 
-      (credit.own ? "Own Goal â€” " : "") + getScoreDisplayName(credit.scorer); 
+      (credit.own ? "Own Goal — " : "") + getScoreDisplayName(credit.scorer); 
 
   } 
 
@@ -4493,7 +4493,7 @@ match.winner = finalWin ? selectedTeam : opponent;
 
   const scoreLine = 
 
-    `${match.team1} ${match.score1} â€” ${match.score2} ${match.team2}`; 
+    `${match.team1} ${match.score1} — ${match.score2} ${match.team2}`; 
 
 
 
@@ -4857,11 +4857,11 @@ function makeRosterPlayerHTML(playerData, role, label) {
 
       <div class="rosterStats"> 
 
-        PAC ${playerData.pace} Â· SHO ${playerData.shooting} Â· 
+        PAC ${playerData.pace} · SHO ${playerData.shooting} · 
 
-        PAS ${playerData.passing} Â· DRI ${playerData.dribbling} Â· 
+        PAS ${playerData.passing} · DRI ${playerData.dribbling} · 
 
-        DEF ${playerData.defending} Â· PHY ${playerData.physical} 
+        DEF ${playerData.defending} · PHY ${playerData.physical} 
 
       </div> 
 
@@ -4929,7 +4929,7 @@ function showRosterModal(teamName) {
 
   document.getElementById("rosterTeamName").textContent = rank
 
-    ? `${teamName} â€” Rank #${rank}`
+    ? `${teamName} — Rank #${rank}`
 
     : teamName; 
 
@@ -5074,7 +5074,7 @@ function makeGroupHTML(group) {
 
         <td class="pts"><b>${row.points}</b></td> 
 
-        <td class="qual">${i === r16Cutoff - 1 ? "â–²" : (isDirect ? "âœ“" : (isPlayoff ? "â—†" : ""))}</td> 
+        <td class="qual">${i === r16Cutoff - 1 ? "▲" : (isDirect ? "✓" : (isPlayoff ? "◆" : ""))}</td> 
 
       </tr> 
 
@@ -7365,7 +7365,7 @@ const UPDATE_LOG = [
     tag: "",
     title: "Real Player Name Label",
     notes: [
-      "The on-pitch label now shows the <b>actual player you control</b> - MbappÃ©, Saliba, Saka - instead of the generic <b>YOU</b>.",
+      "The on-pitch label now shows the <b>actual player you control</b> - Mbappé, Saliba, Saka - instead of the generic <b>YOU</b>.",
       "Goal scorers and match stat names use the same real player names.",
     ],
   },
@@ -7506,7 +7506,7 @@ const UPDATE_LOG = [
     tag: "",
     title: "Choose Your Club",
     notes: [
-      "Career setup is rebuilt as a <b>three-step arrow selector</b>: browse nations, leagues and clubs with â€¹ â€º buttons.",
+      "Career setup is rebuilt as a <b>three-step arrow selector</b>: browse nations, leagues and clubs with ‹ › buttons.",
       "The club panel shows a <b>shield crest in the club's colours</b>, big ATTACK / MIDFIELD / DEFENCE numbers, star rating and a TEAM counter.",
       "<b>CONFIRM CLUB</b> locks in your pick and updates the status line, like the classic team-select screens.",
       "League arrows are greyed out when a nation only has one league.",
@@ -7602,9 +7602,9 @@ const UPDATE_LOG = [
     notes: [
       "<b>News goes worldwide in both careers</b>. Player and Manager career back pages now pull stories from the entire football world (other clubs and their players), not just your own.",
       "World stories appear after matches and around the start of a season, covering injuries, transfers, manager moves, upsets, milestones, awards, youth breakthroughs and takeover talk.",
-      "Roster-based names (pulled straight from TEAM_ROSTERS) keep headlines authentic, like â€œMbappe suffered a torn ACL during game against Villarrealâ€.",
+      "Roster-based names (pulled straight from TEAM_ROSTERS) keep headlines authentic, like “Mbappe suffered a torn ACL during game against Villarreal”.",
       "Controller navigation and scroll position are now preserved when swapping career hub tabs - no more jumping back to the top after every button press.",
-      "Small polish to the career screensâ€™ focus handling means the gamepad highlight stays exactly where you left it.",
+      "Small polish to the career screens’ focus handling means the gamepad highlight stays exactly where you left it.",
     ],
   },
   {
@@ -8760,8 +8760,8 @@ const UPDATE_LOG = [
     tag: "",
     title: "Capped the camera's rotation when you play downfield",
     notes: [
-      "In the side view, the camera used to keep swinging toward the player all the way until they reached the goal line - a full 69Â° twist that made attacking play hard to read.",
-      "The yaw now bottoms out at about 46Â° instead. It still turns to track you the moment you advance past midfield, but once you're deep in the attacking third it stops winding further, so the goal and the play stay in frame instead of the world spinning around.",
+      "In the side view, the camera used to keep swinging toward the player all the way until they reached the goal line - a full 69° twist that made attacking play hard to read.",
+      "The yaw now bottoms out at about 46° instead. It still turns to track you the moment you advance past midfield, but once you're deep in the attacking third it stops winding further, so the goal and the play stay in frame instead of the world spinning around.",
     ],
   },
   {

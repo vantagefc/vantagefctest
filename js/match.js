@@ -5762,21 +5762,21 @@ const ICON_PLAYERS = {
 
     { name: "MAX Cristiano Ronaldo", role: "attacker", stats: { pace: 99, shooting: 99, passing: 99, dribbling: 99, defending: 99, physical: 99 } },
 
-    { name: "MAX EusÃ©bio", role: "attacker", stats: { pace: 99, shooting: 99, passing: 99, dribbling: 99, defending: 99, physical: 99 } }
+    { name: "MAX Eusébio", role: "attacker", stats: { pace: 99, shooting: 99, passing: 99, dribbling: 99, defending: 99, physical: 99 } }
 
   ],
 
   Brazil: [ 
 
-    { name: "MAX PelÃ©", role: "attacker", stats: { pace: 99, shooting: 99, passing: 99, dribbling: 99, defending: 99, physical: 99 } },
+    { name: "MAX Pelé", role: "attacker", stats: { pace: 99, shooting: 99, passing: 99, dribbling: 99, defending: 99, physical: 99 } },
 
-    { name: "MAX Ronaldo NazÃ¡rio", role: "attacker", stats: { pace: 99, shooting: 99, passing: 99, dribbling: 99, defending: 99, physical: 99 } },
+    { name: "MAX Ronaldo Nazário", role: "attacker", stats: { pace: 99, shooting: 99, passing: 99, dribbling: 99, defending: 99, physical: 99 } },
 
     { name: "MAX Garrincha", role: "attacker", stats: { pace: 99, shooting: 99, passing: 99, dribbling: 99, defending: 99, physical: 99 } },
 
     { name: "MAX Zico", role: "attacker", stats: { pace: 99, shooting: 99, passing: 99, dribbling: 99, defending: 99, physical: 99 } },
 
-    { name: "MAX RomÃ¡rio", role: "attacker", stats: { pace: 99, shooting: 99, passing: 99, dribbling: 99, defending: 99, physical: 99 } },
+    { name: "MAX Romário", role: "attacker", stats: { pace: 99, shooting: 99, passing: 99, dribbling: 99, defending: 99, physical: 99 } },
 
     { name: "MAX Ronaldinho", role: "attacker", stats: { pace: 99, shooting: 99, passing: 99, dribbling: 99, defending: 99, physical: 99 } }
 
@@ -5814,7 +5814,7 @@ const ICON_PLAYERS = {
 
   Spain: [ 
 
-    { name: "MAX Alfredo Di StÃ©fano", role: "attacker", stats: { pace: 99, shooting: 99, passing: 99, dribbling: 99, defending: 99, physical: 99 } }
+    { name: "MAX Alfredo Di Stéfano", role: "attacker", stats: { pace: 99, shooting: 99, passing: 99, dribbling: 99, defending: 99, physical: 99 } }
 
   ],
 

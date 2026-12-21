@@ -1584,7 +1584,7 @@ function randNation() {
 
 const MYCLUB_NATION_LEGENDS = {
   Brazil: [
-    ["PelÃ©", 99, "attacker"], ["Ronaldo Nazario", 96, "attacker"], ["Ronaldinho", 95, "attacker"],
+    ["Pelé", 99, "attacker"], ["Ronaldo Nazario", 96, "attacker"], ["Ronaldinho", 95, "attacker"],
     ["Rivaldo", 93, "attacker"], ["Neymar", 91, "attacker"], ["Garrincha", 94, "attacker"],
     ["Kaka", 93, "midfielder"], ["Zico", 93, "midfielder"], ["Cafu", 92, "defender"],
     ["Roberto Carlos", 92, "defender"], ["Jairzinho", 92, "attacker"], ["Dida", 91, "goalkeeper"]
@@ -4541,7 +4541,7 @@ function myClubRunLiveSim(c, match) {
     if (typeof myClubShowLiveSimReport === "function") {
       myClubShowLiveSimReport(home + " " + h + "-" + a + " " + away, events);
     } else {
-      if (typeof myClubLobbyMsg === "function") myClubLobbyMsg(home + " " + h + "-" + a + " " + away + " | " + events.slice(0,3).join(" â€¢ "));
+      if (typeof myClubLobbyMsg === "function") myClubLobbyMsg(home + " " + h + "-" + a + " " + away + " | " + events.slice(0,3).join(" • "));
     }
   } catch (e) {}
   return { score1: h, score2: a, events: events };
@@ -6854,7 +6854,7 @@ function lcInfoBtn(invoke) {
 
 function lcDupeStrip(card) {
   const n = myClubDupCount(card);
-  return n >= 2 ? '<span class="lcDupe">DUPE Ã—' + n + '</span>' : "";
+  return n >= 2 ? '<span class="lcDupe">DUPE ×' + n + '</span>' : "";
 }
 
 function lcRareStrip(card) {
@@ -8646,7 +8646,7 @@ function renderMyClubHomeTab() {
   const st = myClubDailyState(c);
   html += '<div class="myClubPaneCard mcSection"><h3>Daily Reward</h3>' +
     '<div class="mcDaily' + (st.ready ? " mcDailyReady" : "") + '">' +
-      '<div class="mcDailyIcon">' + (st.ready ? "ðŸŽ" : "âœ“") + '</div>' +
+      '<div class="mcDailyIcon">' + (st.ready ? "🎁" : "✓") + '</div>' +
       '<div class="mcDailyMeta">' +
         '<div class="mcDailyTitle">' + (st.ready ? "Day " + st.streak + " reward ready" : "Claimed today") + '</div>' +
         '<div class="mcDailySub">' + formatMoney(st.coins) + ' + ' + st.xp + ' XP</div>' +
@@ -10816,7 +10816,7 @@ function lineupStatHTML(p) {
     ["PAC", p.pace], ["SHO", p.shooting], ["PAS", p.passing],
     ["DRI", p.dribbling], ["DEF", p.defending], ["PHY", p.physical]
   ];
-  return stats.map(s => "<span>" + s[0] + " <i>" + (s[1] == null ? "â€“" : s[1]) + "</i></span>").join("");
+  return stats.map(s => "<span>" + s[0] + " <i>" + (s[1] == null ? "–" : s[1]) + "</i></span>").join("");
 }
 
 function lineupStatBars(p) {
@@ -10829,7 +10829,7 @@ function lineupStatBars(p) {
     const w = Math.max(4, Math.round((v / 99) * 100));
     return '<div class="lcStat"><span class="lsKey">' + s[0] + '</span>' +
       '<span class="lcBar"><i style="width:' + w + '%"></i></span>' +
-      '<b>' + (s[1] == null ? "â€“" : s[1]) + '</b></div>';
+      '<b>' + (s[1] == null ? "–" : s[1]) + '</b></div>';
   }).join("");
 }
 
@@ -11557,7 +11557,7 @@ function renderMyClubLineupTab() {
       ' ondragover="lineupDragOver(event)" ondragleave="lineupDragLeave(event)"' +
       ' ondrop="lineupBenchDrop(event,' + i + ')">';
     if (bc) {
-      html += '<button class="mbX" title="Remove from match bench" onclick="event.stopPropagation(); lineupBenchClick(' + i + ')">Ã—</button>';
+      html += '<button class="mbX" title="Remove from match bench" onclick="event.stopPropagation(); lineupBenchClick(' + i + ')">×</button>';
       html += '<div class="mbCard">' +
         '<span class="mbOvr">' + ovr + '</span>' +
         (posLabel ? '<span class="mbPos">' + escapeHtml(posLabel) + '</span>' : "") +
@@ -11644,7 +11644,7 @@ function renderMyClubLineupTab() {
     '<button class="sel">My Club (' + bench.length + ')</button>' +
     '</div></div>';
   html += '<div class="lineupSearchRow">' +
-    '<input id="lineupSearchInput" class="lineupSearchInput" type="text" autocomplete="off" placeholder="Search your cards by name, position or typeâ€¦" value="' + escapeHtml(lineupSearch) + '" oninput="lineupSetSearch(this.value)" />' +
+    '<input id="lineupSearchInput" class="lineupSearchInput" type="text" autocomplete="off" placeholder="Search your cards by name, position or type…" value="' + escapeHtml(lineupSearch) + '" oninput="lineupSetSearch(this.value)" />' +
     (lineupSearch ? '<button class="lineupSearchClear" title="Clear search" onclick="lineupClearSearch()">&times;</button>' : '') +
     '</div>';
   html += '<div class="lineupSortRow">' +
