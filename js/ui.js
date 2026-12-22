@@ -13760,7 +13760,10 @@ applyControlsScheme();
     "Use the Update Log on the home screen to see what changed.",
     "Hold sprint to close down the ball carrier.",
   ];
-  const TOTAL_GB = 3.2;
+  const LOAD_MIN_MS = 2200;  // shortest time the loading screen stays up
+  const LOAD_MAX_MS = 8000;  // never wait longer than this for the page to finish loading
+  let loadStart = 0;
+  let wantSkip = false;
   let phase = "cine";
   let prog = 0;
   let stageIndex = -1;
@@ -13808,7 +13811,7 @@ applyControlsScheme();
     prog = Math.max(0, Math.min(100, value));
     if (fill) fill.style.width = prog.toFixed(2) + "%";
     if (pct) pct.textContent = Math.round(prog) + "%";
-    if (mbEl) mbEl.textContent = (prog / 100 * TOTAL_GB).toFixed(1) + " / " + TOTAL_GB.toFixed(1) + " GB";
+    if (mbEl) mbEl.textContent = "Step " + (Math.min(stageForProgress(prog), BOOT_STAGES.length - 1) + 1) + " / " + BOOT_STAGES.length;
     if (bar) bar.setAttribute("aria-valuenow", String(Math.round(prog)));
   }
 
@@ -13836,7 +13839,7 @@ applyControlsScheme();
     cloud.classList.add("bootReady");
     if (liveTextEl) liveTextEl.textContent = "Ready";
     if (skipEl) skipEl.textContent = "Starting game";
-    at(700, finish);
+    at(400, finish);
   }
 
   function rotateTip() {
@@ -13854,12 +13857,13 @@ applyControlsScheme();
   function startLoading() {
     if (phase !== "cine") return;
     setPhase("load");
+    loadStart = performance.now();
     buildSteps();
     cloud.classList.add("showLoad");
     cinema.classList.add("cineWarm");
     const versionEl = document.getElementById("homeVersion");
     if (versionEl && buildEl) buildEl.textContent = versionEl.textContent.trim();
-    if (skipEl) skipEl.textContent = "Loading game assets";
+    if (skipEl) skipEl.textContent = "Loading game assets - press any key to skip";
     setStage(0);
     setProgress(0);
     rotateTip();
@@ -13867,25 +13871,31 @@ applyControlsScheme();
     stepLoad();
   }
 
+  function pageReady() { return document.readyState === "complete"; }
+
+  // Progress follows a short timer, but holds at 96% until the page has really
+  // finished loading (scripts, images, fonts), so the bar never says "done" early.
   function stepLoad() {
     if (phase !== "load") return;
-    const gap = 100 - prog;
-    let inc = 0.75 + Math.random() * 1.15;
-    if (gap < 18) inc *= 0.82;
-    if (gap < 7) inc = Math.min(gap, 0.18 + Math.random() * 0.32);
-    setProgress(prog + inc);
+    const elapsed = performance.now() - loadStart;
+    const ready = pageReady() || elapsed >= LOAD_MAX_MS;
+    if (wantSkip && ready) { completeLoad(); return; }
+    let target = Math.min(100, (elapsed / LOAD_MIN_MS) * 100);
+    if (!ready) target = Math.min(target, 96);
+    setProgress(Math.max(prog, target));
     const nextStage = stageForProgress(prog);
     if (nextStage !== stageIndex) setStage(nextStage);
     if (prog >= 100) {
       completeLoad();
       return;
     }
-    at(120 + Math.random() * 90, stepLoad);
+    at(50, stepLoad);
   }
 
   function skip() {
-    if (done || phase !== "cine") return;
-    startLoading();
+    if (done) return;
+    if (phase === "cine") { startLoading(); return; }
+    if (phase === "load") wantSkip = true;  // finishes as soon as the page is ready
   }
 
   function onKey(e) { if (!e.repeat) skip(); }
