@@ -1,0 +1,69 @@
+/* Vantage FC - glass theme layer. Loads after style.css.
+   To switch it off, remove its <link> line from index.html. */
+:root{
+  --gl-bg:rgba(255,255,255,.06);--gl-bg2:rgba(255,255,255,.11);
+  --gl-line:rgba(255,255,255,.14);--gl-line2:rgba(255,255,255,.32);
+  --gl-blur:blur(16px) saturate(1.35);--gl-gold:#ffdc82;--gl-r:14px;
+  --gl-shadow:0 10px 30px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.10);
+  --gl-fill:radial-gradient(900px 600px at 6% -8%,rgba(32,176,134,.30),transparent 62%),radial-gradient(800px 620px at 102% 104%,rgba(52,104,224,.24),transparent 60%),linear-gradient(160deg,#07191f,#06121a 52%,#050b12);
+  --panel:rgba(14,28,36,.55);--panel-2:rgba(255,255,255,.08);--line:rgba(255,255,255,.14);
+}
+html.perfLow{--gl-bg:rgba(26,40,48,.92);--gl-bg2:rgba(38,54,64,.95);--gl-blur:none}
+html{background:#050d14;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.3) transparent}
+body{background:transparent!important}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:var(--gl-fill)}
+
+/* full screens share the same ambient backdrop */
+html :is(#worldCupScreen,#championsScreen,#customTournamentScreen,#careerScreen,#managerScreen,#myClubScreen,#bracketScreen){background:var(--gl-fill)!important}
+
+/* panels and cards */
+html :is(#worldCupScreen,#championsScreen,#customTournamentScreen,#careerScreen,#managerScreen,#myClubScreen,#bracketScreen,#quickMatchModal,#practicePickerModal,#myClubSetupModal,#settingsModal,#hubModal,#packModal,#marketBuyModal,#marketListModal,#myClubLevelModal,#updateLogModal,#rosterModal,#teamEditorModal,#myClubSearchModal)
+:is(.wcSetup,.f16TeamPanel,.f16PBox,.myClubPaneCard,.cpStoreSection,.mcSection,.mcTile,.shopTile,.practiceCard,.onlModeCard,.myClubXICard,.mktCard,.trainCard,.negSection,.tableCard,.qmSelectorCard,.mbCard,.mcPreviewCard,.menuHeader){
+  background:var(--gl-bg)!important;border:1px solid var(--gl-line)!important;border-radius:var(--gl-r)!important;
+  box-shadow:var(--gl-shadow)!important;backdrop-filter:var(--gl-blur);-webkit-backdrop-filter:var(--gl-blur)}
+
+/* popups */
+.modalOverlay{background:rgba(2,8,12,.52)!important;backdrop-filter:blur(10px) saturate(1.2);-webkit-backdrop-filter:blur(10px) saturate(1.2)}
+html .modalOverlay :is(.modalContent,.practicePickerContent,.pauseContent){
+  background:linear-gradient(160deg,rgba(255,255,255,.13),rgba(255,255,255,.05))!important;border:1px solid var(--gl-line2)!important;
+  border-radius:20px!important;box-shadow:0 24px 70px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.16)!important;
+  backdrop-filter:blur(26px) saturate(1.4);-webkit-backdrop-filter:blur(26px) saturate(1.4)}
+
+/* buttons: glass by default, gold glow when selected */
+html :is(#worldCupScreen,#championsScreen,#customTournamentScreen,#careerScreen,#managerScreen,#myClubScreen,#bracketScreen,.modalOverlay)
+:is(button.wcGhostBtn,button.tcBtn,button.mcBigBtn,button.negBtn,button.mcPreviewBtn,button.myClubQuitBtn,button.teMiniBtn,button.tabBtn,button.f16ArrowBtn,button.lineupBestBtn,button.onlTab,button.wcNationBtn,button.ctSegBtn,button.f16ClubTile):not(.active):not(.on):not(.sel):not(.isActive):not([aria-selected="true"]){
+  background:var(--gl-bg)!important;border:1px solid var(--gl-line)!important;border-radius:12px!important;color:#eef4f6!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.08)!important;backdrop-filter:var(--gl-blur);-webkit-backdrop-filter:var(--gl-blur);
+  transition:background .18s,border-color .18s,transform .18s}
+html :is(#worldCupScreen,#championsScreen,#customTournamentScreen,#careerScreen,#managerScreen,#myClubScreen,#bracketScreen,.modalOverlay)
+:is(button.wcGhostBtn,button.tcBtn,button.mcBigBtn,button.negBtn,button.mcPreviewBtn,button.myClubQuitBtn,button.teMiniBtn,button.tabBtn,button.f16ArrowBtn,button.lineupBestBtn,button.onlTab,button.wcNationBtn,button.ctSegBtn,button.f16ClubTile):not(.active):not(.on):not(.sel):not(.isActive):not([aria-selected="true"]):hover{
+  background:var(--gl-bg2)!important;border-color:var(--gl-line2)!important;transform:translateY(-1px)}
+html :is(#worldCupScreen,#championsScreen,#customTournamentScreen,#careerScreen,#managerScreen,#myClubScreen,#bracketScreen,.modalOverlay)
+:is(button.tabBtn,button.onlTab,button.wcNationBtn,button.ctSegBtn,button.f16ClubTile):is(.active,.on,.sel,.isActive,[aria-selected="true"]){
+  background:linear-gradient(160deg,rgba(255,220,130,.26),rgba(255,220,130,.10))!important;border:1px solid var(--gl-gold)!important;
+  border-radius:12px!important;color:#fff!important;box-shadow:0 0 0 2px rgba(255,220,130,.22),0 0 22px rgba(255,220,130,.22)!important}
+html :is(#worldCupScreen,#careerScreen,#managerScreen,#customTournamentScreen) button.wcNationBtn.sel :is(.pcHint,.wcNationName){color:#e6edf0!important}
+html :is(#worldCupScreen,#careerScreen,#managerScreen,#customTournamentScreen) button.wcNationBtn.sel .wcNationCode{background:rgba(255,220,130,.25)!important;color:var(--gl-gold)!important}
+html :is(#worldCupScreen,#careerScreen,#managerScreen,#customTournamentScreen) button.f16ClubTile.sel{color:#fff!important}
+html :is(#worldCupScreen,#championsScreen,#customTournamentScreen,#careerScreen,#managerScreen,#myClubScreen,.modalOverlay) button.wcPrimaryBtn{
+  background:linear-gradient(135deg,#fff1bd,#e9b949)!important;color:#1a1305!important;border:0!important;border-radius:999px!important;box-shadow:0 8px 24px rgba(233,185,73,.30)!important}
+
+/* fields */
+html :is(#worldCupScreen,#championsScreen,#customTournamentScreen,#careerScreen,#managerScreen,#myClubScreen,.modalOverlay)
+:is(input:not([type=range]):not([type=checkbox]):not([type=radio]):not([type=color]),select,textarea){
+  background:rgba(255,255,255,.07)!important;border:1px solid var(--gl-line)!important;border-radius:10px!important;color:#fff!important}
+html :is(#worldCupScreen,#championsScreen,#customTournamentScreen,#careerScreen,#managerScreen,#myClubScreen,.modalOverlay) :is(input,select,textarea):focus{
+  outline:none;border-color:var(--gl-gold)!important;box-shadow:0 0 0 3px rgba(255,220,130,.2)!important}
+
+/* home hub */
+html #modeSelectScreen.neonHome{background:transparent!important}
+html #modeSelectScreen.neonHome :is(.nhTopBar,.nhSidebar){background:rgba(255,255,255,.045)!important;border-color:var(--gl-line)!important;box-shadow:none!important;backdrop-filter:var(--gl-blur);-webkit-backdrop-filter:var(--gl-blur)}
+html #modeSelectScreen.neonHome :is(.nhSideBtn,.nhResourcePill,.nhProfile){background:var(--gl-bg)!important;border:1px solid var(--gl-line)!important;border-radius:12px!important;color:#e6edf0!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.08)!important}
+html #modeSelectScreen.neonHome .nhSideBtn.active{background:var(--gl-bg2)!important;border-color:var(--gl-gold)!important;color:#fff!important;box-shadow:0 0 0 2px rgba(255,220,130,.22),0 0 18px rgba(255,220,130,.25)!important}
+html #modeSelectScreen.neonHome .nhMenuItem{background:var(--gl-bg)!important;border-top:1px solid var(--gl-line)!important;border-right:1px solid var(--gl-line)!important;border-bottom:1px solid var(--gl-line)!important;border-radius:var(--gl-r)!important;box-shadow:var(--gl-shadow)!important;backdrop-filter:var(--gl-blur);-webkit-backdrop-filter:var(--gl-blur);transition:transform .2s,background .2s,border-color .2s}
+html #modeSelectScreen.neonHome .nhMenuItem:is(:hover,:focus-visible){background:var(--gl-bg2)!important;border-color:var(--gl-line2)!important;transform:translateY(-2px)}
+html #modeSelectScreen.neonHome .nhMenuIcon{background:rgba(255,255,255,.09)!important;border:1px solid var(--gl-line)!important;border-radius:10px!important}
+html #modeSelectScreen.neonHome :has(> .nhBottomItem){background:rgba(255,255,255,.05)!important;border-top:1px solid var(--gl-line)!important;backdrop-filter:var(--gl-blur);-webkit-backdrop-filter:var(--gl-blur)}
+
+/* keyboard focus */
+html :is(#modeSelectScreen,#worldCupScreen,#championsScreen,#customTournamentScreen,#careerScreen,#managerScreen,#myClubScreen,.modalOverlay) button:focus-visible{outline:2px solid rgba(255,220,130,.9)!important;outline-offset:2px}
